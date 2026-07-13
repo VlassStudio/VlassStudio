@@ -1,5 +1,7 @@
 import type { Metadata } from "next"
 import { Inter, Fraunces } from "next/font/google"
+import { Analytics } from "@vercel/analytics/next"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import "./globals.css"
 import { LanguageProvider } from "@/context/LanguageContext"
 
@@ -58,6 +60,8 @@ export default function RootLayout({
     <html lang="id" className={`${inter.variable} ${fraunces.variable} h-full`}>
       <body className="min-h-full antialiased">
         <LanguageProvider>{children}</LanguageProvider>
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   )
