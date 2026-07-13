@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     "Jasa 3D Product Render",
   ],
   icons: {
-    icon: "/image/logo.png",
-    shortcut: "/image/logo.png",
-    apple: "/image/logo.png",
+    icon: "/image/icon.png",
+    shortcut: "/image/icon.png",
+    apple: "/image/apple-icon.png",
   },
   openGraph: {
     title: "Vlass Studio — Creative Digital Studio",
